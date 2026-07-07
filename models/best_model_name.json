@@ -1,0 +1,8 @@
+{
+  "best_model": "RandomForest",
+  "mean_test_r2": {
+    "RandomForest": 0.894375,
+    "XGBoost": 0.8812249999999999,
+    "HistGradientBoosting": 0.8812500000000001
+  }
+}

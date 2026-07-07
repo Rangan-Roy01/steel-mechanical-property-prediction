@@ -1,0 +1,68 @@
+{
+  "RandomForest": {
+    "0.2% Proof Stress (MPa)": {
+      "R2": 0.9372,
+      "MAE": 21.63,
+      "RMSE": 33.29
+    },
+    "Tensile Strength (MPa)": {
+      "R2": 0.9375,
+      "MAE": 22.3,
+      "RMSE": 30.97
+    },
+    "Elongation (%)": {
+      "R2": 0.8492,
+      "MAE": 2.23,
+      "RMSE": 3.24
+    },
+    "Reduction in Area (%)": {
+      "R2": 0.8536,
+      "MAE": 3.39,
+      "RMSE": 4.44
+    }
+  },
+  "XGBoost": {
+    "0.2% Proof Stress (MPa)": {
+      "R2": 0.9436,
+      "MAE": 20.02,
+      "RMSE": 31.54
+    },
+    "Tensile Strength (MPa)": {
+      "R2": 0.9198,
+      "MAE": 24.59,
+      "RMSE": 35.09
+    },
+    "Elongation (%)": {
+      "R2": 0.8377,
+      "MAE": 2.48,
+      "RMSE": 3.36
+    },
+    "Reduction in Area (%)": {
+      "R2": 0.8238,
+      "MAE": 3.66,
+      "RMSE": 4.87
+    }
+  },
+  "HistGradientBoosting": {
+    "0.2% Proof Stress (MPa)": {
+      "R2": 0.9434,
+      "MAE": 19.97,
+      "RMSE": 31.61
+    },
+    "Tensile Strength (MPa)": {
+      "R2": 0.9472,
+      "MAE": 20.14,
+      "RMSE": 28.46
+    },
+    "Elongation (%)": {
+      "R2": 0.8353,
+      "MAE": 2.42,
+      "RMSE": 3.38
+    },
+    "Reduction in Area (%)": {
+      "R2": 0.7991,
+      "MAE": 3.81,
+      "RMSE": 5.2
+    }
+  }
+}

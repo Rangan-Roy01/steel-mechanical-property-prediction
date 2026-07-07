@@ -1,0 +1,25 @@
+{
+  "features": [
+    "C",
+    "Si",
+    "Mn",
+    "P",
+    "S",
+    "Ni",
+    "Cr",
+    "Mo",
+    "Cu",
+    "V",
+    "Al",
+    "N",
+    "Ceq",
+    "Nb + Ta",
+    "Temperature (\u00b0C)"
+  ],
+  "targets": [
+    "0.2% Proof Stress (MPa)",
+    "Tensile Strength (MPa)",
+    "Elongation (%)",
+    "Reduction in Area (%)"
+  ]
+}
