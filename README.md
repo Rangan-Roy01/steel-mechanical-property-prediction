@@ -92,13 +92,3 @@ sensible result rather than a black-box artifact.
 
 ---
 
-## CV bullet points (CDC format)
-
-**Mechanical Property Prediction for Low-Alloy Steels | Multi-output Regression, SHAP**
-- Built a multi-output regression pipeline predicting 4 mechanical properties (proof stress, tensile strength, elongation, reduction in area) of low-alloy steels from 15 composition/temperature features on 914 real NIMS MatNavi test records spanning 95 alloys.
-- Designed leakage-safe grouped cross-validation (GroupKFold/GroupShuffleSplit by alloy) to ensure model generalizes to **unseen alloy chemistries**, not just unseen test points, closing a common data-leakage gap in materials ML.
-- Benchmarked Random Forest, XGBoost, and HistGradientBoosting with RandomizedSearchCV (25-iteration grouped 5-fold tuning); selected Random Forest as best performer, achieving **R² of 0.94 (proof stress), 0.94 (tensile strength), 0.85 (elongation), 0.85 (reduction in area)** on held-out alloys.
-- Applied SHAP (TreeExplainer) to interpret predictions across all 4 targets, identifying temperature, V, and Mo as dominant drivers — consistent with known secondary-hardening metallurgy, strengthening the model's physical credibility for recruiters/panels.
-- Identified and corrected a physically implausible outlier (6661 MPa tensile strength entry) via domain-knowledge-driven data validation before training.
-
-*(Trim to 2-3 bullets on the CV itself; keep the rest for interview talking points.)*
